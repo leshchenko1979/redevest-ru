@@ -8,14 +8,15 @@ import { renderProjectPageHtml, renderLegalPageHtml } from './vite-build-pages.j
 
 const srcDir = path.join(__dirname, 'src');
 const distDir = path.join(__dirname, 'dist');
-const SITE_BASE = 'https://rede-vest.ru';
+const SITE_BASE = 'https://redevest.ru';
 /** Referenced only from emitted project HTML, not imported — must be copied into dist/assets */
 const MONO_LOGO_SVGS = ['telegram-logo-mono.svg', 'max-logo-mono.svg'];
 
 const LEGAL_PAGES = [
   { slug: 'events', md: 'legal/events.md' },
   { slug: 'privacy', md: 'legal/privacy.md' },
-  { slug: 'community-rules', md: 'legal/community-rules.md' }
+  { slug: 'community-rules', md: 'legal/community-rules.md' },
+  { slug: 'rent-payouts', md: 'legal/rent-payouts.md' }
 ];
 
 function buildLegalCtaBlocks(metadata) {
